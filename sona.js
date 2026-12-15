@@ -152,3 +152,31 @@ accordionHeaders.forEach(header => {
         }
     });
 });
+
+// --- Theme Toggle ---
+// const themeToggle = document.getElementById('theme-toggle');
+// const themeIcon = themeToggle ? themeToggle.querySelector('i') : null;
+
+// if (themeToggle && themeIcon) {
+//     // Check for saved theme in localStorage
+//     const savedTheme = localStorage.getItem('theme');
+//     if (savedTheme === 'light') {
+//         document.body.classList.add('light-theme');
+//         themeIcon.classList.remove('fa-sun');
+//         themeIcon.classList.add('fa-moon');
+//     }
+
+//     themeToggle.addEventListener('click', () => {
+//         document.body.classList.toggle('light-theme');
+        
+//         if (document.body.classList.contains('light-theme')) {
+//             localStorage.setItem('theme', 'light');
+//             themeIcon.classList.remove('fa-sun');
+//             themeIcon.classList.add('fa-moon');
+//         } else {
+//             localStorage.setItem('theme', 'dark');
+//             themeIcon.classList.remove('fa-moon');
+//             themeIcon.classList.add('fa-sun');
+//         }
+//     });
+// }
